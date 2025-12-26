@@ -1,0 +1,42 @@
+buildscript {
+  ext {
+    buildToolsVersion = "34.0.0"
+    minSdkVersion = 21
+    compileSdkVersion = 34
+    targetSdkVersion = 34
+    ndkVersion = "25.1.8937393"
+    kotlinVersion = "1.8.0"
+  }
+  repositories {
+    google()
+    mavenCentral()
+  }
+  dependencies {
+    classpath("com.android.tools.build:gradle")
+    classpath("com.facebook.react:react-native-gradle-plugin")
+  }
+}
+
+apply plugin: "com.android.library"
+apply plugin: "com.facebook.react-native"
+
+android {
+  ndkVersion rootProject.ext.ndkVersion
+  compileSdkVersion rootProject.ext.compileSdkVersion
+
+  namespace "com.rnmediacompressor"
+  defaultConfig {
+    minSdkVersion rootProject.ext.minSdkVersion
+    targetSdkVersion rootProject.ext.targetSdkVersion
+  }
+}
+
+repositories {
+  mavenCentral()
+  google()
+  maven { url "https://www.jitpack.io" }
+}
+
+dependencies {
+  implementation "com.facebook.react:react-native"
+}

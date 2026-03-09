@@ -99,3 +99,4 @@ If you still see the error after rebuilding:
    - iOS: Check `ios/Podfile` should include the pod
    - Android: Check `android/settings.gradle` should include the module
 
+

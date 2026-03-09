@@ -9,3 +9,4 @@ echo "Starting Expo to regenerate .expo directory..."
 echo "Press Ctrl+C after you see 'Metro waiting on...' to stop"
 npx expo start --clear
 
+
